@@ -90,8 +90,7 @@ void ACppCharacter::Turn(float Angle) {
 }
 
 void ACppCharacter::TriggerEvent() {
-    // 여기에 나만의 이벤트 로직 넣으면 돼
-    // 예시로 색깔 바꾸는 메시지 출력
+    // 색깔 바꾸는 메시지 출력
     GEngine->AddOnScreenDebugMessage(
         -1, 3.f, FColor::Red,
         TEXT("이벤트 발생")
